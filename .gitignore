@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+.env
+.env.*
+*.log
+*.bak
+*.swp
+# FastAPI static
+/audio_files/
+/image_files/
+# ChromaDB
+backend/chroma_db/
+# Node/React/Vite
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+# VSCode
+.vscode/
+# OS
+.DS_Store
+Thumbs.db
+# Jupyter
+*.ipynb_checkpoints
+# Misc
+*.idea/
+*.sublime-workspace
+*.sublime-project
+*.tmp
+*.cache
+*.coverage
+*.egg-info/
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+# Ignore local settings
+*.local
+*.secret
